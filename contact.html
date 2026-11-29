@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Mutley&#39;s Dog Grooming, Bishop Auckland</title>
+<meta name="description" content="Mutley's Dog Grooming on Newgate Street, Bishop Auckland. Full grooms, bath and blow dry, nail trims, ear cleaning, hand stripping and puppy grooms with Tracy. Pick up and drop off available. 4.8 stars from 156 Google reviews. Call 07951 501658.">
+<meta name="theme-color" content="#FBE3EB">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..700&family=Onest:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.27/dist/lenis.css">
+<style>
+:root{
+  --bg:#FFF8FA; --pink:#FBE3EB; --pink-2:#F7D3DF; --rail:#F5CCDA; --rail-2:#F0BED0; --line:#EDC6D4; --white:#FFFFFF;
+  --rose:#E2799D; --rose-d:#A3385F; --plum:#3C1E2B; --plum-2:#55303F; --muted:#6B4C59;
+  --railw:clamp(232px,19vw,300px);
+  --display:'Fredoka', 'Trebuchet MS', sans-serif;
+  --body:'Onest', 'Helvetica Neue', Arial, sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--rail);color:var(--plum);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--display);font-weight:600;line-height:1.04;letter-spacing:-.015em}
+p{margin:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;z-index:200;background:var(--plum);color:var(--white);padding:10px 14px;border-radius:10px}
+.skip:focus{top:12px}
+:focus-visible{outline:2px solid var(--rose-d);outline-offset:3px}
+.icon{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.stars{display:inline-flex;gap:2px;vertical-align:middle}
+.stars .icon{width:14px;height:14px;fill:currentColor;stroke:none}
+.ln-mask{padding-bottom:.12em;margin-bottom:-.12em}
+
+.page{position:relative;min-height:100vh;background:var(--bg)}
+@media (min-width:1100px){ .page{margin:0 var(--railw)} }
+.wrap{padding:0 clamp(22px,4.4vw,56px)}
+section{position:relative;overflow:hidden;overflow:clip;scroll-margin-top:84px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:600 13px/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--rose-d)}
+.eyebrow svg{width:16px;height:16px;fill:var(--rose)}
+.h2{font-size:clamp(36px,3.9vw,54px);margin-top:14px}
+.h2 em{font-style:normal;color:var(--rose-d)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font:600 16px/1 var(--body);text-decoration:none;border:2px solid transparent;transition:background .2s,color .2s,border-color .2s,transform .15s;touch-action:manipulation}
+.btn .icon{width:20px;height:20px}
+.btn:active{transform:scale(.98)}
+.btn-p{background:var(--plum);color:var(--white)}
+.btn-p:hover{background:var(--rose-d)}
+.btn-l{border-color:var(--plum);color:var(--plum);background:transparent}
+.btn-l:hover{background:var(--plum);color:var(--white)}
+.btn-w{background:var(--white);color:var(--plum)}
+.btn-w:hover{background:var(--plum);color:var(--white)}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,248,250,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:84px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand .mk{width:42px;height:42px;border-radius:50%;background:var(--pink-2);display:grid;place-items:center}
+.brand .mk svg{width:24px;height:24px;fill:var(--rose-d)}
+.brand b{display:block;font:600 21px/1 var(--display);letter-spacing:-.01em}
+.brand small{display:block;margin-top:4px;font-size:12.5px;color:var(--muted)}
+.nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0}
+.nav ul a,.nav .btn{white-space:nowrap}
+@media (min-width:1100px){ .brand small{display:none} }
+.nav ul a{text-decoration:none;font-weight:500;font-size:15px;color:var(--muted);transition:color .2s}
+.nav ul a:hover{color:var(--plum)}
+.nav .btn{min-height:46px;padding:0 18px;font-size:15px}
+@media (max-width:940px){ .nav ul{display:none} }
+@media (max-width:520px){ .nav .btn span{display:none} .nav .btn{width:46px;padding:0} .brand small{display:none} .nav .wrap{height:72px} }
+
+/* hero */
+.hero{background:var(--pink);padding:clamp(48px,6.5vw,92px) 0 clamp(56px,7vw,96px)}
+.hero-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(36px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(44px,4.8vw,72px);margin-top:18px}
+.hero h1 em{font-style:normal;color:var(--rose-d)}
+.hero .lede{margin-top:22px;color:var(--muted);font-size:clamp(17px,1.4vw,19px);max-width:46ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .cta{margin-top:32px}
+.status{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:9px 16px 9px 12px;border-radius:999px;background:var(--white);font-size:14.5px;font-weight:500}
+.status i{width:9px;height:9px;border-radius:50%;background:#9AA0A6}
+.status.open i{background:#2E9E5B;box-shadow:0 0 0 4px rgba(46,158,91,.16)}
+.fan{position:relative;height:clamp(340px,34vw,470px)}
+.fan figure{position:absolute;margin:0;width:56%;aspect-ratio:3/4;background:var(--white);padding:10px 10px 40px;border-radius:14px;box-shadow:0 24px 50px -24px rgba(60,30,43,.45)}
+.fan figure img{width:100%;height:100%;object-fit:cover;border-radius:8px;background:var(--pink-2)}
+.fan figcaption{position:absolute;left:14px;right:14px;bottom:11px;font:500 14px/1 var(--display);color:var(--muted);text-align:center}
+.fan .f1{left:0;top:10%;rotate:-7deg;z-index:1}
+.fan .f2{left:22%;top:0;rotate:2deg;z-index:3}
+.fan .f3{right:0;top:14%;rotate:8deg;z-index:2}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:clamp(44px,5vw,64px)}
+.facts div{background:var(--white);border-radius:18px;padding:20px 22px}
+.facts b{display:flex;align-items:center;gap:10px;font:600 28px/1 var(--display);white-space:nowrap}
+.facts b .stars{color:var(--rose)}
+.facts div>span{display:block;margin-top:8px;font-size:14.5px;color:var(--muted);line-height:1.45}
+@media (max-width:860px){ .hero-grid{grid-template-columns:1fr} .fan{height:330px;max-width:420px;width:100%} }
+@media (max-width:640px){
+  .cta .btn{flex:1 1 100%}
+  .facts{grid-template-columns:1fr;gap:12px}
+  .fan{height:300px}
+}
+
+/* generic section heads */
+.head{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:end;margin-bottom:clamp(36px,5vw,56px)}
+.head p{color:var(--muted);max-width:42ch}
+@media (max-width:860px){ .head{grid-template-columns:1fr;gap:18px} }
+
+/* services */
+.list{background:var(--bg);padding:clamp(80px,10vw,128px) 0}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.s{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:26px 26px 28px;display:flex;flex-direction:column}
+.s .ic{width:46px;height:46px;border-radius:14px;background:var(--pink);display:grid;place-items:center;color:var(--rose-d)}
+.s .ic .icon{width:24px;height:24px}
+.s h3{font-size:24px;margin-top:18px}
+.s p{margin-top:8px;color:var(--muted);font-size:16px}
+.s q{display:block;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);font-size:15px;font-style:italic;color:var(--plum);quotes:"“" "”"}
+.s small{display:block;margin-top:6px;font-size:13px;font-weight:600;color:var(--muted)}
+.s.wide{grid-column:span 2;background:var(--plum);color:var(--white);border-color:var(--plum)}
+.s.wide .ic{background:var(--plum-2);color:#F7BBD0}
+.s.wide p{color:#E9CFD9}
+.s.wide .soon{display:inline-block;margin-top:14px;padding:6px 12px;border-radius:999px;background:var(--rose);color:var(--plum);font-size:13px;font-weight:600}
+.mentions{margin-top:44px}
+.mentions h3{font:600 15px/1.3 var(--body);letter-spacing:0;margin-bottom:14px}
+.mentions h3 span{font-weight:400;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{font-size:14px;padding:8px 14px;border:1px solid var(--line);background:var(--white);border-radius:999px}
+.chips b{font-weight:600;color:var(--rose-d);margin-left:6px}
+@media (max-width:760px){ .svc{grid-template-columns:1fr;gap:14px} .s.wide{grid-column:auto} .s{padding:24px} }
+
+/* care (nervous dogs) */
+.care{background:var(--pink);padding:clamp(80px,10vw,128px) 0}
+.notes{columns:2;column-gap:16px}
+.note{break-inside:avoid;margin:0 0 16px;background:var(--white);border-radius:22px;padding:24px 24px 22px}
+.note .tag{display:inline-block;font:600 12px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--rose-d);background:var(--pink);padding:7px 11px;border-radius:999px}
+.note blockquote{margin:14px 0 0;font-size:16.5px;line-height:1.6}
+.note cite{display:block;margin-top:10px;font-style:normal;font-size:13.5px;font-weight:600;color:var(--muted)}
+@media (max-width:760px){ .notes{columns:1} }
+
+/* gallery */
+.work{background:var(--bg);padding:clamp(80px,10vw,128px) 0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tile{margin:0;border-radius:18px;overflow:hidden;background:var(--pink-2);aspect-ratio:3/4}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.tile:hover img{transform:scale(1.05)}
+@media (max-width:760px){ .grid{grid-template-columns:repeat(2,1fr);gap:10px} }
+.more{display:inline-flex;align-items:center;gap:8px;margin-top:40px;font-weight:600;text-underline-offset:5px}
+
+/* visit */
+.visit{background:var(--white);padding:clamp(80px,10vw,128px) 0}
+.vgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.v{border:1px solid var(--line);border-radius:22px;padding:24px 24px 26px;background:var(--bg)}
+.v h3{font-size:22px}
+.v p{margin-top:8px;color:var(--muted);font-size:16px}
+.v q{display:block;margin-top:12px;font-size:15px;font-style:italic;quotes:"“" "”"}
+.v small{display:block;margin-top:6px;font-size:13px;font-weight:600;color:var(--muted)}
+@media (max-width:760px){ .vgrid{grid-template-columns:1fr;gap:14px} }
+
+/* about */
+.about{background:var(--pink);padding:clamp(80px,10vw,128px) 0}
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,5vw,64px);align-items:center}
+.portrait{margin:0;position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;background:var(--pink-2)}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.portrait figcaption{position:absolute;left:14px;bottom:14px;background:var(--white);padding:8px 14px;border-radius:999px;font:600 15px/1 var(--display)}
+.about .lede{margin-top:20px;color:var(--muted);font-size:18px;max-width:50ch}
+.aq{margin:24px 0 0;padding:20px 22px;background:var(--white);border-radius:20px}
+.aq blockquote{margin:0;font-size:17px;line-height:1.55}
+.aq cite{display:block;margin-top:8px;font-style:normal;font-size:13.5px;font-weight:600;color:var(--muted)}
+.years{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.years span{background:var(--white);border-radius:16px;padding:14px 18px;font-size:14.5px;color:var(--muted);line-height:1.35}
+.years b{display:block;font:600 26px/1 var(--display);color:var(--plum);margin-bottom:4px}
+@media (max-width:860px){ .about-grid{grid-template-columns:1fr} .portrait{max-width:420px;aspect-ratio:1/1} }
+
+/* band */
+.band{background:var(--plum);color:var(--white);padding:clamp(88px,11vw,150px) 0}
+.band blockquote{margin:0;font:500 clamp(32px,4.2vw,58px)/1.15 var(--display);max-width:22ch}
+.band figcaption{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;font-size:15px;color:#E8C9D5}
+.band figcaption b{color:var(--white)}
+.band .stars{color:var(--rose)}
+.score{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;margin-top:clamp(48px,6vw,72px);padding-top:28px;border-top:1px solid rgba(255,255,255,.22)}
+.score .num{font:600 88px/.8 var(--display)}
+.score p{color:#E8C9D5;font-size:15px;line-height:1.45}
+.score p b{display:block;color:var(--white);font-size:17px}
+.score a{margin-left:auto;font-weight:600;text-underline-offset:5px}
+@media (max-width:620px){ .score a{margin-left:0;flex-basis:100%} }
+
+/* rails */
+.rails{color:var(--plum);background:var(--rail)}
+.rail{position:relative;overflow:hidden}
+.track{display:flex;flex-direction:column;gap:12px;padding:12px}
+.rv{margin:0;padding:20px 20px 22px;background:rgba(255,255,255,.62);border-radius:18px}
+.rv .stars{color:var(--rose-d);margin-bottom:10px}
+.rv blockquote{margin:0;font-size:15px;line-height:1.58}
+.rv figcaption{margin-top:12px;font-size:13px;font-weight:600;display:flex;justify-content:space-between;gap:10px}
+.rv figcaption span{font-weight:400;color:var(--muted)}
+.rail-tag{position:absolute;left:0;right:0;z-index:2;padding:0 20px;background:var(--rail-2);font-size:13px;display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--plum-2)}
+.rail-tag b{font:600 26px/1 var(--display);color:var(--plum)}
+.rail-tag b i{font-style:normal;color:var(--rose-d);font-size:20px}
+.rail-tag a{text-decoration:none;font-weight:600}
+.rail-tag a:hover{text-decoration:underline;text-underline-offset:4px}
+@media (min-width:1100px){
+  .rails{position:fixed;inset:0;z-index:40;pointer-events:none;background:none}
+  .rail{position:absolute;top:0;bottom:0;width:var(--railw);background:var(--rail);pointer-events:auto}
+  .rail.l{left:0;border-right:1px solid var(--line)}.rail.r{right:0;border-left:1px solid var(--line)}
+  .rail .mask{position:absolute;inset:84px 0 0 0;-webkit-mask:linear-gradient(transparent,#000 8%,#000 88%,transparent);mask:linear-gradient(transparent,#000 8%,#000 88%,transparent)}
+  .rail-tag{top:0;height:84px;border-bottom:1px solid var(--line)}
+}
+@media (max-width:1099px){
+  .rails{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--rail)}
+  .rail{height:680px}
+  .rail .mask{position:absolute;inset:0;-webkit-mask:linear-gradient(transparent,#000 9%,#000 91%,transparent);mask:linear-gradient(transparent,#000 9%,#000 91%,transparent)}
+  .rail-tag{display:none}
+}
+@media (max-width:700px){
+  .rails{grid-template-columns:1fr}
+  .rail.r{display:none}
+  .rail{height:620px}
+  .track{padding:12px 22px;gap:14px}
+  .rv{padding:22px}
+  .rv blockquote{font-size:16px}
+}
+.reviews-m{display:none;background:var(--rail);padding:clamp(64px,9vw,96px) 0 0}
+.reviews-m .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
+.reviews-m .top a{font-weight:600;text-underline-offset:5px}
+@media (max-width:1099px){ .reviews-m{display:block} }
+
+/* faq */
+.faq{background:var(--bg);padding:clamp(80px,10vw,128px) 0}
+.qa{margin-top:clamp(32px,4vw,48px);display:grid;gap:12px}
+details{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:0 22px}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font:500 20px/1.3 var(--display)}
+summary::-webkit-details-marker{display:none}
+summary .pm{position:relative;width:16px;height:16px;flex:none}
+summary .pm::before,summary .pm::after{content:"";position:absolute;left:0;top:7px;width:16px;height:2px;border-radius:2px;background:currentColor;transition:transform .3s var(--ease)}
+summary .pm::after{transform:rotate(90deg)}
+details[open] summary .pm::after{transform:rotate(0)}
+.ans{overflow:hidden}
+.ans p{padding:0 0 22px;color:var(--muted);max-width:62ch}
+
+/* contact */
+.contact{background:var(--pink);padding:clamp(80px,10vw,128px) 0}
+.contact-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,4vw,48px);align-items:start}
+.contact .lede{margin-top:20px;color:var(--muted);max-width:44ch}
+.phone{display:inline-block;margin-top:28px;font:600 clamp(40px,4.6vw,60px)/1 var(--display);text-decoration:none;color:var(--plum);border-bottom:3px solid var(--rose);padding-bottom:6px}
+.phone:hover{color:var(--rose-d)}
+.contact .cta{margin-top:28px}
+.box{background:var(--white);border-radius:22px;padding:24px}
+.box+.box{margin-top:14px}
+.box h3{font-size:20px;margin-bottom:12px}
+.hours{width:100%;border-collapse:collapse;font-size:15.5px;font-variant-numeric:tabular-nums}
+.hours td{padding:9px 0;border-top:1px solid var(--line)}
+.hours tr:first-child td{border-top:0}
+.hours td+td{text-align:right}
+.hours tr.today td{font-weight:600;color:var(--rose-d)}
+.box p{color:var(--muted);font-size:15.5px}
+.box p+p{margin-top:8px}
+.map{margin-top:14px;border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:var(--pink-2)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+@media (max-width:860px){ .contact-grid{grid-template-columns:1fr} }
+footer.foot{background:var(--plum);color:#E8C9D5;padding:28px 0 32px;font-size:14px}
+footer.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer.foot a{color:var(--white);text-underline-offset:4px}
+
+.mbar{display:none}
+@media (max-width:760px){
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;padding:8px;background:var(--white);border:1px solid var(--line);border-radius:999px;box-shadow:0 14px 34px -14px rgba(60,30,43,.4)}
+  .mbar .btn{min-height:50px;padding:0 10px}
+  body{padding-bottom:88px}
+}
+@media (prefers-reduced-motion:reduce){
+  .rail .mask{overflow-y:auto;-webkit-mask:none;mask:none}
+  .track .dup{display:none}
+  *{transition:none!important}
+}
+.phead{background:var(--pink);color:var(--plum);padding:clamp(56px,8vw,110px) 0 clamp(48px,6vw,80px);border-bottom:1px solid var(--line)}
+.phead .eyebrow{color:var(--rose-d)}
+.phead h1{font-size:clamp(44px,5.4vw,84px);margin-top:20px;max-width:16ch}
+.phead h1 em{font-style:normal;color:var(--rose-d)}
+.phead p:not(.eyebrow){margin-top:22px;color:var(--muted);max-width:54ch;font-size:clamp(17px,1.35vw,19px)}
+.phead .cta{margin-top:30px}
+.nav ul a[aria-current]{color:var(--plum);text-decoration:underline;text-decoration-color:var(--rose);text-underline-offset:8px;text-decoration-thickness:2px}
+ @media (max-width:900px){ .nav .wrap{flex-wrap:wrap;height:auto;padding-top:12px;padding-bottom:0;row-gap:10px} .nav ul{display:flex;order:3;width:100%;overflow-x:auto;gap:22px;padding:11px 0 12px;border-top:1px solid var(--line);scrollbar-width:none} .nav ul a{white-space:nowrap} }
+.more{display:inline-flex;margin-top:36px;font-weight:700;text-underline-offset:5px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.6l2.9 6.1 6.6.8-4.9 4.6 1.2 6.6L12 17.5l-5.8 3.2 1.2-6.6L2.5 9.5l6.6-.8z"/></symbol>
+  <symbol id="i-paw" viewBox="0 0 24 24"><ellipse cx="6" cy="9" rx="2.2" ry="2.8"/><ellipse cx="10" cy="5.6" rx="2.2" ry="2.8"/><ellipse cx="14.4" cy="5.6" rx="2.2" ry="2.8"/><ellipse cx="18.4" cy="9" rx="2.2" ry="2.8"/><path d="M12.2 11c-3 0-6 3.6-6 6.2 0 2 1.6 2.8 3.2 2.8 1.2 0 1.8-.6 2.8-.6s1.6.6 2.8.6c1.6 0 3.2-.8 3.2-2.8 0-2.6-3-6.2-6-6.2z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="none" d="M3.5 20.5l1.3-4.3A8.6 8.6 0 1 1 8 19.3z"/><path fill="none" d="M9 8.6c.2 2.9 2.6 5.3 5.6 5.7l1.1-1.2-1.7-1-1 .8a4.6 4.6 0 0 1-2.4-2.4l.8-1-1-1.7z"/></symbol>
+  <symbol id="i-scissors" viewBox="0 0 24 24"><circle fill="none" cx="6" cy="6" r="3"/><circle fill="none" cx="6" cy="18" r="3"/><path fill="none" d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path fill="none" d="M12 3s-6 6.6-6 11a6 6 0 0 0 12 0c0-4.4-6-11-6-11z"/></symbol>
+  <symbol id="i-nail" viewBox="0 0 24 24"><path fill="none" d="M7 20c0-6 2-12 5-16 3 4 5 10 5 16"/><path fill="none" d="M9.5 15h5"/></symbol>
+  <symbol id="i-ear" viewBox="0 0 24 24"><path fill="none" d="M7 9a5 5 0 0 1 10 0c0 3-2.5 4-3 6.5S12 20 10 20s-3-1.5-3-3"/><path fill="none" d="M11 9.5a1.5 1.5 0 0 1 3 0c0 1.5-2 2-2 3.5"/></symbol>
+  <symbol id="i-comb" viewBox="0 0 24 24"><path fill="none" d="M3 7h18v4H3zM5 11v6M8 11v6M11 11v6M14 11v6M17 11v6M20 11v6"/></symbol>
+  <symbol id="i-pup" viewBox="0 0 24 24"><path fill="none" d="M5 9c0-3 2-5 7-5s7 2 7 5v4a7 7 0 0 1-14 0z"/><path fill="none" d="M5 9L3 14M19 9l2 5"/><circle cx="9.5" cy="11" r="1" fill="currentColor" stroke="none"/><circle cx="14.5" cy="11" r="1" fill="currentColor" stroke="none"/><path fill="none" d="M11 15h2"/></symbol>
+  <symbol id="i-van" viewBox="0 0 24 24"><path fill="none" d="M2 7h12v9H2zM14 10h4l3 3v3h-7"/><circle fill="none" cx="6" cy="17.5" r="1.8"/><circle fill="none" cx="17" cy="17.5" r="1.8"/></symbol>
+  <symbol id="i-bun" viewBox="0 0 24 24"><path fill="none" d="M9 10C8 6 8 3 9.5 3S11 6 11 10M13 10c1-4 1-7 2.5-7S16 6 15 10"/><ellipse fill="none" cx="12" cy="15.5" rx="6" ry="5"/></symbol>
+</svg>
+
+<div class="page">
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Mutley's Dog Grooming, home"><span class="mk" aria-hidden="true"><svg><use href="#i-paw"/></svg></span><span><b>Mutley’s</b><small>Dog Grooming · Bishop Auckland</small></span></a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Tracy</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+    <a class="btn btn-p" href="tel:+447951501658" aria-label="Call Mutley's on 07951 501658"><svg class="icon"><use href="#i-phone"/></svg><span>07951 501658</span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="phead">
+  <div class="wrap">
+    <p class="eyebrow"><svg><use href="#i-paw"/></svg>Contact</p>
+    <h1>Book a <em>groom.</em></h1>
+    <p>Phone, text or WhatsApp 07951 501658. Open Tuesday to Saturday 8:30am to 6pm, and Monday 9am to 5pm.</p>
+    <div class="cta"><a class="btn btn-p" href="tel:+447951501658"><svg class="icon"><use href="#i-phone"/></svg>Call to book</a><a class="btn btn-l" href="https://wa.me/447951501658?text=Hi%20Tracy%2C%20I%20found%20Mutley%27s%20on%20Google.%20I%27d%20like%20to%20book%20a%20groom%20for%20my%20dog%3A" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>WhatsApp</a></div>
+  </div>
+</section>
+<section class="contact" id="contact" aria-labelledby="ct-h">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="eyebrow"><svg><use href="#i-paw"/></svg>Details</p>
+      <h2 class="h2" id="ct-h">Book their next <em>pamper.</em></h2>
+      <p class="lede">Phone, text or WhatsApp Tracy to book a groom, nail trim or puppy visit.</p>
+      <a class="phone" href="tel:+447951501658">07951 501658</a>
+      <div class="cta">
+        <a class="btn btn-p" href="tel:+447951501658"><svg class="icon"><use href="#i-phone"/></svg>Call now</a>
+        <a class="btn btn-l" href="https://wa.me/447951501658?text=Hi%20Tracy%2C%20I%20found%20Mutley%27s%20on%20Google.%20I%27d%20like%20to%20book%20a%20groom%20for%20my%20dog%3A" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>WhatsApp</a>
+      </div>
+    </div>
+    <div>
+      <div class="box">
+        <h3>Opening hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>9am – 5pm</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>8:30am – 6pm</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>8:30am – 6pm</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>8:30am – 6pm</td></tr>
+          <tr data-d="5"><td>Friday</td><td>8:30am – 6pm</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>8:30am – 6pm</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <div class="box">
+        <h3>Find us</h3>
+        <p>Newgate Street, Bishop Auckland DL14 7EN</p>
+        <p><a href="https://maps.google.com/?cid=18104960772535943293" target="_blank" rel="noopener">Open in Google Maps</a></p>
+      </div>
+      <div class="map" data-lenis-prevent><iframe title="Map to Mutley's Dog Grooming, Newgate Street, Bishop Auckland" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Mutley%27s%20Dog%20Grooming%2C%20Newgate%20St%2C%20Bishop%20Auckland%20DL14%207EN&amp;z=16&amp;output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+<section class="visit" id="visit" aria-labelledby="vi-h">
+  <div class="wrap">
+    <p class="eyebrow"><svg><use href="#i-paw"/></svg>Good to know</p>
+    <h2 class="h2" id="vi-h" style="margin-bottom:clamp(32px,4vw,48px)">Booking a <em>groom.</em></h2>
+    <div class="vgrid">
+      <div class="v reveal"><h3>Phone or text to book</h3><p>Call or message 07951 501658.</p><q>just need to phone or text</q><small>David Anderson</small></div>
+      <div class="v reveal"><h3>Short notice? Ask</h3><p>Tracy will try to squeeze you in when she can.</p><q>she managed to slot him in with very short notice.</q><small>Jake Moore</small></div>
+      <div class="v reveal"><h3>Bring cash</h3><p>Customers mention payment is cash only, so check when you book.</p><q>Amazing prices but only accept cash, definitely worth the trip to the cash machine tho!</q><small>Kaitlyne Townsend</small></div>
+      <div class="v reveal"><h3>Coat tips to take home</h3><p>Ask about looking after their coat between visits.</p><q>been given some really good and helpful advice on how to help my dogs coat in between appointments.</q><small>Emma Snowball</small></div>
+    </div>
+  </div>
+</section>
+<section class="faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <p class="eyebrow"><svg><use href="#i-paw"/></svg>Questions</p>
+    <h2 class="h2" id="faq-h">Before you <em>book.</em></h2>
+    <div class="qa">
+      <details><summary>How do I book?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Phone or text 07951 501658. You can also send a WhatsApp message.</p></div></details>
+      <details><summary>Do you take card?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Customers mention payment is cash only. Check with Tracy when you book.</p></div></details>
+      <details><summary>Can you collect my dog?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Yes, a pick up and drop off service is available. Ask about it when you book.</p></div></details>
+      <details><summary>My dog is nervous. Will they be OK?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Anxious, grumpy, elderly and first-time dogs are some of Tracy’s regulars. Let her know when you book so she can take her time.</p></div></details>
+      <details><summary>Do you groom cats or small pets?<span class="pm" aria-hidden="true"></span></summary><div class="ans"><p>Rabbits, guinea pigs and other small pets are welcome for nails and little paw trims. Cat grooming is coming soon.</p></div></details>
+    </div>
+  </div>
+</section>
+<section class="reviews-m" id="reviews-m" aria-labelledby="rvm-h">
+  <div class="wrap">
+    <p class="eyebrow"><svg><use href="#i-paw"/></svg>Google reviews</p>
+    <div class="top">
+      <h2 class="h2" id="rvm-h">4.8 from 156 reviews</h2>
+      <a href="https://maps.google.com/?cid=18104960772535943293" target="_blank" rel="noopener">Read them on Google</a>
+    </div>
+  </div>
+  <div id="railSlot"></div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Mutley’s Dog Grooming · Newgate Street, Bishop Auckland DL14 7EN</span>
+    <a href="tel:+447951501658">07951 501658</a>
+  </div>
+</footer>
+</div>
+
+<aside class="rails" id="rails" aria-label="Google reviews">
+  <div class="rail l">
+    <div class="rail-tag"><b>4.8 <i>★</i></b><span>156 Google reviews</span></div>
+    <div class="mask"><div class="track">
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Took my little Bobby here for his first trip to the groomers today and I will definitely be returning. Tracy was very welcoming from the minute we walked through the door. It’s clear that she cares a lot about the dogs and the work that she does. My little man had a cut, bath and nails done and came out looking and smelling absolutely delightful! Very reasonably priced too. Thankyou</blockquote><figcaption>Ashleigh Booth<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Took our 2 dogs Alfie and Maggie to be groomed. Both dogs can be a little nervous but Tracy was very patient with them and has groomed them to a very high standard. Very professional service. Would definitely recommend. Tracy has done a fantastic job. Thankyou Tracy.</blockquote><figcaption>Chardonnay Berry<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Tracy is absolutely amazing. I drop my furry mess of and she works her magic and I pick up my groomed dog smelling great and looking sharp. And my dog loves going to see her. Very professional and super happy to have a chat and fuss the daylights out of my pup. Wouldn't go anywhere elce .Thanks</blockquote><figcaption>Steven Senior<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Took my dog here recently and was very impressed, went for a bath, cut and nails and came out looking and smelling beautiful. Tracey definitely takes her time with the dogs and gives them her full love and attention. Will definitely be going here from now on</blockquote><figcaption>Macey Lowe<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>first time coming here on Wednesday, my little staffy took to Tracy straight away. My little lily come home looking and spelling beautiful. Can’t praise Tracy enough after a bad past with other groomers. Thank you so much. See you in a couple month x</blockquote><figcaption>Katie Revill<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>I couldn’t recommend Tracy at Mutleys enough. I have a naughty Shih Tzu that has been barred from previous groomers, but the professionalism, time and patience Tracy has put in with Bobby is second to none. Some groomers are all about the money nowadays but you can absolutely tell Tracy has a genuine love for the dogs she grooms 10/10</blockquote><figcaption>Julie Coates<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Took my 2 large dogs for their nails to be trimmed. She handled them excellently and did a great job, plus offered advice on ear cleaning, really nice and helpful.</blockquote><figcaption>Rebecca Lloyd<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Been coming here for years absolutely brilliant service, very reliable, fantastic value for money. Dogs are always happy and well turned out each and every time. Definitely worth the money and the five stars.</blockquote><figcaption>Lizzie Moody<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>A wonderful experience today. I desperately needed to have my little Shih Tzu cut and the lady couldn't have been kinder - she managed to slot him in with very short notice. He came out looking a different dog, happy and smelling beautiful. Excellent customer service too! I can unreservedly recommend.</blockquote><figcaption>Jake Moore<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Our Cairn Terrier “Bonny” after her 1st visit to Mutley’s and it won’t be the last, Tracy listened intently to how I wanted her clipped and she delivered 10/10</blockquote><figcaption>Alan Kirkup<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>I’ve been bringing my dog here the last year or so, always really pleased with how she’s cut. Also been given some really good and helpful advice on how to help my dogs coat in between appointments.</blockquote><figcaption>Emma Snowball<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>My dog Holly is 16, on end of life care and blind . I take her to Mutleys as Tracy is brilliant with her. Tracy has a wonderful caring nature and my dog is really happy when she goes to be cut. Tracy always makes an excellent job and Holly looks wonderful when she is cut. Highly recommend Mutleys.</blockquote><figcaption>Valerie Hindmarch<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Tracy did a fab job with Ozzy. He is a very anxious dog and she was amazing and managed to trim his nails which most groomers haven’t managed!! Would def recommend.</blockquote><figcaption>Cheryl Lilly<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>I have taken my black shihtzu Snoopy to Mutleys for nearly 9 years and have always received excellent professional services from Tracey. He always comes out looking extremely smart and smelling very sweet. I would thoroughly recommend Mutleys dog groomers to everyone. Tracey is a very experienced dog groomer.</blockquote><figcaption>Pamela Davies<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>First time we have used Mutley's and couldn't fault the service. Alfie can be grumpy with other dogs, but was happy wandering around with Tracy's dogs. Clearly felt at home there. Thanks Tracy for a great job</blockquote><figcaption>Nigel Connah<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Owner is a lovely woman. Brought my puppy for a little cut and nails trimmed. She was really patient and caring towards him when he got scared. Will definitely be using this groomers from now on.</blockquote><figcaption>Clare Trotter<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Always does a grand job of sorting our Border terrier out. Third time he has been to Mutleys. He never seems chewed when we pick him up.</blockquote><figcaption>Gillian Cooper<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>I took my Pom Fred today for a teddy bear cut and honestly can’t be happier with it. Highly recommend taking your dogs here</blockquote><figcaption>dre dog<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>I wouldn’t go anywhere else My girls love going to Tracey For a pamper day I can’t recommend her enough It’s like home from home</blockquote><figcaption>Ellen Mcmeekin<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Lovely friendly place treats my dogs like her own great service .. xx</blockquote><figcaption>Botiliz Ltd<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Took my little Bobby here for his first trip to the groomers today and I will definitely be returning. Tracy was very welcoming from the minute we walked through the door. It’s clear that she cares a lot about the dogs and the work that she does. My little man had a cut, bath and nails done and came out looking and smelling absolutely delightful! Very reasonably priced too. Thankyou</blockquote><figcaption>Ashleigh Booth<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Took our 2 dogs Alfie and Maggie to be groomed. Both dogs can be a little nervous but Tracy was very patient with them and has groomed them to a very high standard. Very professional service. Would definitely recommend. Tracy has done a fantastic job. Thankyou Tracy.</blockquote><figcaption>Chardonnay Berry<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Tracy is absolutely amazing. I drop my furry mess of and she works her magic and I pick up my groomed dog smelling great and looking sharp. And my dog loves going to see her. Very professional and super happy to have a chat and fuss the daylights out of my pup. Wouldn't go anywhere elce .Thanks</blockquote><figcaption>Steven Senior<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Took my dog here recently and was very impressed, went for a bath, cut and nails and came out looking and smelling beautiful. Tracey definitely takes her time with the dogs and gives them her full love and attention. Will definitely be going here from now on</blockquote><figcaption>Macey Lowe<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>first time coming here on Wednesday, my little staffy took to Tracy straight away. My little lily come home looking and spelling beautiful. Can’t praise Tracy enough after a bad past with other groomers. Thank you so much. See you in a couple month x</blockquote><figcaption>Katie Revill<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>I couldn’t recommend Tracy at Mutleys enough. I have a naughty Shih Tzu that has been barred from previous groomers, but the professionalism, time and patience Tracy has put in with Bobby is second to none. Some groomers are all about the money nowadays but you can absolutely tell Tracy has a genuine love for the dogs she grooms 10/10</blockquote><figcaption>Julie Coates<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Took my 2 large dogs for their nails to be trimmed. She handled them excellently and did a great job, plus offered advice on ear cleaning, really nice and helpful.</blockquote><figcaption>Rebecca Lloyd<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Been coming here for years absolutely brilliant service, very reliable, fantastic value for money. Dogs are always happy and well turned out each and every time. Definitely worth the money and the five stars.</blockquote><figcaption>Lizzie Moody<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>A wonderful experience today. I desperately needed to have my little Shih Tzu cut and the lady couldn't have been kinder - she managed to slot him in with very short notice. He came out looking a different dog, happy and smelling beautiful. Excellent customer service too! I can unreservedly recommend.</blockquote><figcaption>Jake Moore<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Our Cairn Terrier “Bonny” after her 1st visit to Mutley’s and it won’t be the last, Tracy listened intently to how I wanted her clipped and she delivered 10/10</blockquote><figcaption>Alan Kirkup<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>I’ve been bringing my dog here the last year or so, always really pleased with how she’s cut. Also been given some really good and helpful advice on how to help my dogs coat in between appointments.</blockquote><figcaption>Emma Snowball<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>My dog Holly is 16, on end of life care and blind . I take her to Mutleys as Tracy is brilliant with her. Tracy has a wonderful caring nature and my dog is really happy when she goes to be cut. Tracy always makes an excellent job and Holly looks wonderful when she is cut. Highly recommend Mutleys.</blockquote><figcaption>Valerie Hindmarch<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Tracy did a fab job with Ozzy. He is a very anxious dog and she was amazing and managed to trim his nails which most groomers haven’t managed!! Would def recommend.</blockquote><figcaption>Cheryl Lilly<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>I have taken my black shihtzu Snoopy to Mutleys for nearly 9 years and have always received excellent professional services from Tracey. He always comes out looking extremely smart and smelling very sweet. I would thoroughly recommend Mutleys dog groomers to everyone. Tracey is a very experienced dog groomer.</blockquote><figcaption>Pamela Davies<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>First time we have used Mutley's and couldn't fault the service. Alfie can be grumpy with other dogs, but was happy wandering around with Tracy's dogs. Clearly felt at home there. Thanks Tracy for a great job</blockquote><figcaption>Nigel Connah<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Owner is a lovely woman. Brought my puppy for a little cut and nails trimmed. She was really patient and caring towards him when he got scared. Will definitely be using this groomers from now on.</blockquote><figcaption>Clare Trotter<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Always does a grand job of sorting our Border terrier out. Third time he has been to Mutleys. He never seems chewed when we pick him up.</blockquote><figcaption>Gillian Cooper<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>I took my Pom Fred today for a teddy bear cut and honestly can’t be happier with it. Highly recommend taking your dogs here</blockquote><figcaption>dre dog<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>I wouldn’t go anywhere else My girls love going to Tracey For a pamper day I can’t recommend her enough It’s like home from home</blockquote><figcaption>Ellen Mcmeekin<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Lovely friendly place treats my dogs like her own great service .. xx</blockquote><figcaption>Botiliz Ltd<span>Google</span></figcaption></figure>
+    </div></div>
+  </div>
+  <div class="rail r">
+    <div class="rail-tag"><span>Straight from Google</span><a href="https://maps.google.com/?cid=18104960772535943293" target="_blank" rel="noopener">Read all ↗</a></div>
+    <div class="mask"><div class="track">
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>We have been taking our dog, Fabio, to Muttleys for the past few years, and we couldn't be happier with the service. Tracey does an absolutely fantastic job with his grooming, nail trimming, and overall care. Fabio always comes back looking great. We highly recommend Muttleys to anyone looking for professional, friendly, and high quality grooming for their dog.</blockquote><figcaption>Wilsonjay Brown<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Brilliant service at Mutleys Dog Groomers! Nice and friendly and made us feel at ease. Prices are fair too. This was Luna’s first groom, and I wasn’t sure how she’d be, but she handled it really well. She came out looking and smelling amazing! I've added a before and after! Definitely recommend</blockquote><figcaption>Laura Goundry<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Tracy did an amazing job with Dash! She made sure he was at ease as he can be a little anxious, she went above and beyond. Came out so fresh and will definitely be returning. Thank you so much Tracy</blockquote><figcaption>ashlii johnson<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Took Jess my springer spaniel in today she’s come out a different dog! She’s done an absolutely fantastic job on her and Jess smells amazing! Definitely be back. Thank you</blockquote><figcaption>Vicky<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>First time here with my 2 cocapoos, Tracey was lovely friendly and did a wonderful groom, booked in again, highly recommend her, my girls were happy , did a lovely groom x</blockquote><figcaption>Andrew Snowball<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Absolutely brilliant, lovely staff, great with my hyperactive dog. She hates getting her nails done but they are very calm with her. Amazing prices but only accept cash, definitely worth the trip to the cash machine tho!</blockquote><figcaption>Kaitlyne Townsend<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Tracy was very helpful this morning. I have a very uncooperative pug who needed her claws clipping. Tracy provided a fabulous service and reassured for me and my anxious pug! Thanks again!!</blockquote><figcaption>peter lodge<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>I've been using mutleys since my dog was a puppy, he's now 11 and I highly recommend mutleys dog grooming, Tracy is an absolute diamond and is always willing to go above and beyond for people and their pets, wouldn't go anywhere else</blockquote><figcaption>Karen Bell<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Amazing service, took my Shih Tzu there and as he is only 14 weeks old expected the whole thing to be a nightmare, but instead it was easy and the woman in the shop was extremely helpful and worked very well with our pup, will defo be back</blockquote><figcaption>Dan Lowe<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>I've taken my Jack Russell×Westie to Mutleys for the past 6 years or more - at least 4 times per year. Tracy always does an excellent groom &amp; trims his nails beautifully. Nothing is too much trouble - this lady is a genuine dog lover - I would not trust anyone else with my little dog &amp; he always gets compliments on his cut!</blockquote><figcaption>Carol Dinsdale<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Brought my dog for the first time who is difficult to groom and was desperate for a groom Tracey was lovely and done an amazing job she fit my cockapoo in quickly. Will definitely be back.</blockquote><figcaption>Chloe Hind<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>I have been taken my 3 dogs here for a while, all my dogs adore her and get excited when I pull up outside. I would never trust anyone else with my dogs she is truly amazing</blockquote><figcaption>Hayley West<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>My dog is very particular about trusting groomers as an anxious pooch. Feels very comfortable here and is always relaxed going in and when i pick him up. 2nd visit for us today and will definitely use again. Groom is great an he smells divine with his aftershave on!</blockquote><figcaption>Rebecca Lawrence<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Take my Bedlington here and always comes out looking like a different dog looks years younger and smells amazing.</blockquote><figcaption>alison bradshaw<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Couldn’t find a decent dog groomer until we found Mutleys. Best dog groomer in Bishop by far and we won’t go anywhere else. Tracy treats my 3 as if they were her own and they love her.</blockquote><figcaption>Victoria Hoggarth<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>My Labrador Retriever is very nervous when getting her paws clipped, but Tracy managed it in a very professional way…highly recommend the caring,friendly and very helpful approach Mutleys Dog Grooming have towards their furry friends and their owners!</blockquote><figcaption>rosina sampson<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Excellent Job, Border Terrier Ringo hated going for his groom before Tracy started doing him,no problems now,hes never looked so good and comes home happy everytime,well recommended service at a great price</blockquote><figcaption>Nigel West<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Lovely service iv been taken my two biscons there for the last couple of hair cuts and they have come out lovely they also love playing with the owners two dogs while there there</blockquote><figcaption>Ellie Carlyle<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Absolute brilliant service she booked our dog Elsa in at the drop of a hat Elsa came out like a new dog looking and smelling great thanks again muttleys couldn't recommend you enough</blockquote><figcaption>Rachel.e Canavan<span>Google</span></figcaption></figure>
+      <figure class="rv"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Great service! Was able to fit us in with short notice. Friendly staff</blockquote><figcaption>Nicola Owen<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>We have been taking our dog, Fabio, to Muttleys for the past few years, and we couldn't be happier with the service. Tracey does an absolutely fantastic job with his grooming, nail trimming, and overall care. Fabio always comes back looking great. We highly recommend Muttleys to anyone looking for professional, friendly, and high quality grooming for their dog.</blockquote><figcaption>Wilsonjay Brown<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Brilliant service at Mutleys Dog Groomers! Nice and friendly and made us feel at ease. Prices are fair too. This was Luna’s first groom, and I wasn’t sure how she’d be, but she handled it really well. She came out looking and smelling amazing! I've added a before and after! Definitely recommend</blockquote><figcaption>Laura Goundry<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Tracy did an amazing job with Dash! She made sure he was at ease as he can be a little anxious, she went above and beyond. Came out so fresh and will definitely be returning. Thank you so much Tracy</blockquote><figcaption>ashlii johnson<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Took Jess my springer spaniel in today she’s come out a different dog! She’s done an absolutely fantastic job on her and Jess smells amazing! Definitely be back. Thank you</blockquote><figcaption>Vicky<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>First time here with my 2 cocapoos, Tracey was lovely friendly and did a wonderful groom, booked in again, highly recommend her, my girls were happy , did a lovely groom x</blockquote><figcaption>Andrew Snowball<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Absolutely brilliant, lovely staff, great with my hyperactive dog. She hates getting her nails done but they are very calm with her. Amazing prices but only accept cash, definitely worth the trip to the cash machine tho!</blockquote><figcaption>Kaitlyne Townsend<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Tracy was very helpful this morning. I have a very uncooperative pug who needed her claws clipping. Tracy provided a fabulous service and reassured for me and my anxious pug! Thanks again!!</blockquote><figcaption>peter lodge<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>I've been using mutleys since my dog was a puppy, he's now 11 and I highly recommend mutleys dog grooming, Tracy is an absolute diamond and is always willing to go above and beyond for people and their pets, wouldn't go anywhere else</blockquote><figcaption>Karen Bell<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Amazing service, took my Shih Tzu there and as he is only 14 weeks old expected the whole thing to be a nightmare, but instead it was easy and the woman in the shop was extremely helpful and worked very well with our pup, will defo be back</blockquote><figcaption>Dan Lowe<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>I've taken my Jack Russell×Westie to Mutleys for the past 6 years or more - at least 4 times per year. Tracy always does an excellent groom &amp; trims his nails beautifully. Nothing is too much trouble - this lady is a genuine dog lover - I would not trust anyone else with my little dog &amp; he always gets compliments on his cut!</blockquote><figcaption>Carol Dinsdale<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Brought my dog for the first time who is difficult to groom and was desperate for a groom Tracey was lovely and done an amazing job she fit my cockapoo in quickly. Will definitely be back.</blockquote><figcaption>Chloe Hind<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>I have been taken my 3 dogs here for a while, all my dogs adore her and get excited when I pull up outside. I would never trust anyone else with my dogs she is truly amazing</blockquote><figcaption>Hayley West<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>My dog is very particular about trusting groomers as an anxious pooch. Feels very comfortable here and is always relaxed going in and when i pick him up. 2nd visit for us today and will definitely use again. Groom is great an he smells divine with his aftershave on!</blockquote><figcaption>Rebecca Lawrence<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Take my Bedlington here and always comes out looking like a different dog looks years younger and smells amazing.</blockquote><figcaption>alison bradshaw<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Couldn’t find a decent dog groomer until we found Mutleys. Best dog groomer in Bishop by far and we won’t go anywhere else. Tracy treats my 3 as if they were her own and they love her.</blockquote><figcaption>Victoria Hoggarth<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>My Labrador Retriever is very nervous when getting her paws clipped, but Tracy managed it in a very professional way…highly recommend the caring,friendly and very helpful approach Mutleys Dog Grooming have towards their furry friends and their owners!</blockquote><figcaption>rosina sampson<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Excellent Job, Border Terrier Ringo hated going for his groom before Tracy started doing him,no problems now,hes never looked so good and comes home happy everytime,well recommended service at a great price</blockquote><figcaption>Nigel West<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Lovely service iv been taken my two biscons there for the last couple of hair cuts and they have come out lovely they also love playing with the owners two dogs while there there</blockquote><figcaption>Ellie Carlyle<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Absolute brilliant service she booked our dog Elsa in at the drop of a hat Elsa came out like a new dog looking and smelling great thanks again muttleys couldn't recommend you enough</blockquote><figcaption>Rachel.e Canavan<span>Google</span></figcaption></figure>
+      <figure class="rv dup" aria-hidden="true"><span class="stars" aria-label="5 stars"><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg></span><blockquote>Great service! Was able to fit us in with short notice. Friendly staff</blockquote><figcaption>Nicola Owen<span>Google</span></figcaption></figure>
+    </div></div>
+  </div>
+</aside>
+
+<div class="mbar">
+  <a class="btn btn-p" href="tel:+447951501658"><svg class="icon"><use href="#i-phone"/></svg>Call</a>
+  <a class="btn btn-l" href="https://wa.me/447951501658?text=Hi%20Tracy%2C%20I%20found%20Mutley%27s%20on%20Google.%20I%27d%20like%20to%20book%20a%20groom%20for%20my%20dog%3A" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg>WhatsApp</a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/SplitText.min.js"></script>
+<script src="https://unpkg.com/lenis@1.3.27/dist/lenis.min.js"></script>
+<script>
+(function(){
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  const $=s=>document.querySelector(s);
+  /* open / closed, in UK time */
+  try{
+    const p=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+    const d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday), m=(+p.hour%24)*60+(+p.minute);
+    const H={0:null,1:[540,1020],2:[510,1080],3:[510,1080],4:[510,1080],5:[510,1080],6:[510,1080]};
+    const t=H[d], open=t&&m>=t[0]&&m<t[1];
+    const row=document.querySelector('#hours tr[data-d="'+d+'"]'); row&&row.classList.add('today');
+    const st=$('#status');
+    if(st){ st.classList.toggle('open',!!open);
+      const nextOpen=()=>{for(let i=1;i<=7;i++){const nd=(d+i)%7;if(H[nd]){const n=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][nd];const h=H[nd][0];return (i===1?'tomorrow':n)+' at '+(h===540?'9am':'8:30am');}}};
+      st.querySelector('span').textContent= open ? 'Open now · until '+(t[1]===1020?'5pm':'6pm')+' today' : (t&&m<t[0] ? 'Closed · opens today at '+(t[0]===540?'9am':'8:30am') : 'Closed · opens '+nextOpen());
+    }
+  }catch(e){}
+  const rails=document.getElementById('rails'), slot=document.getElementById('railSlot'), mq=matchMedia('(max-width:1099px)');
+  const placeRails=()=>{ if(!slot) return; if(mq.matches){ if(rails.parentNode!==slot) slot.appendChild(rails); } else if(rails.parentNode!==document.body){ document.body.insertBefore(rails, $('.mbar')); } };
+  placeRails(); mq.addEventListener('change',()=>{placeRails(); window.ScrollTrigger&&ScrollTrigger.refresh();});
+  document.querySelectorAll('details').forEach(d=>{
+    const s=d.querySelector('summary'), a=d.querySelector('.ans');
+    s.addEventListener('click',e=>{
+      if(!window.gsap||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      e.preventDefault();
+      if(d.open){ gsap.to(a,{height:0,duration:.3,ease:'power2.in',onComplete:()=>{d.open=false;a.style.height='';}}); }
+      else { d.open=true; gsap.fromTo(a,{height:0},{height:a.scrollHeight,duration:.4,ease:'power3.out',onComplete:()=>a.style.height=''}); }
+    });
+  });
+  if(!window.gsap||!window.ScrollTrigger||!window.Lenis) return;
+  gsap.registerPlugin(ScrollTrigger, ...(window.SplitText?[SplitText]:[]));
+  ScrollTrigger.config({ignoreMobileResize:true});
+  const mm=gsap.matchMedia();
+  mm.add('(prefers-reduced-motion: no-preference)',()=>{
+    const lenis=new Lenis({anchors:{offset:-84},lerp:.1});
+    lenis.on('scroll',ScrollTrigger.update);
+    const raf=t=>lenis.raf(t*1000); gsap.ticker.add(raf); gsap.ticker.lagSmoothing(0);
+
+    /* signature: the three fresh-groom photos are dealt onto the table */
+    const cards=gsap.utils.toArray('.fan figure');
+    if(cards.length){
+      gsap.from(cards,{y:80,opacity:0,rotate:0,scale:.92,duration:1.1,ease:'back.out(1.3)',stagger:.14,delay:.35});
+      gsap.to('.fan .f1',{x:-14,rotate:-10,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+      gsap.to('.fan .f3',{x:14,rotate:11,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+    }
+    if(window.SplitText && $('.hero .split, .phead h1')){
+      SplitText.create('.hero .split, .phead h1',{type:'lines',mask:'lines',autoSplit:true,linesClass:'ln',
+        onSplit:self=>gsap.from(self.lines,{yPercent:110,duration:1,ease:'expo.out',stagger:.09,delay:.1})});
+    }
+    const fades=gsap.utils.toArray('.hero .fade, .phead p, .phead .cta');
+    if(fades.length) gsap.from(fades,{y:16,opacity:0,duration:.8,ease:'power3.out',stagger:.09,delay:.3,clearProps:'transform'});
+    if($('.reveal, .chips span, .tile')){
+      gsap.set('.reveal, .chips span, .tile',{y:26,opacity:0});
+      ScrollTrigger.batch('.reveal, .chips span, .tile',{start:'top 92%',once:true,onEnter:els=>gsap.to(els,{y:0,opacity:1,duration:.75,ease:'power3.out',stagger:.06})});
+    }
+    if(window.SplitText && $('.bq')){
+      const q=SplitText.create('.bq',{type:'words'});
+      gsap.from(q.words,{opacity:.2,stagger:.05,ease:'none',scrollTrigger:{trigger:'.bq',start:'top 80%',end:'bottom 50%',scrub:true}});
+    }
+    const tweens=[];
+    document.querySelectorAll('.rail').forEach((rail,i)=>{
+      const tr=rail.querySelector('.track'), up=i===0, dur=tr.children.length*5;
+      const tw=gsap.fromTo(tr,{yPercent:up?0:-50},{yPercent:up?-50:0,ease:'none',duration:dur,repeat:-1});
+      tweens.push(tw);
+      rail.addEventListener('mouseenter',()=>gsap.to(tw,{timeScale:0,duration:.5,overwrite:true}));
+      rail.addEventListener('mouseleave',()=>gsap.to(tw,{timeScale:1,duration:.5,overwrite:true}));
+    });
+    let bt;
+    lenis.on('scroll',({velocity})=>{
+      const s=1+Math.min(Math.abs(velocity)/10,3);
+      tweens.forEach(tw=>{ if(tw.timeScale()>0) gsap.to(tw,{timeScale:s,duration:.2,overwrite:true}); });
+      clearTimeout(bt); bt=setTimeout(()=>tweens.forEach(tw=>{ if(tw.timeScale()>0) gsap.to(tw,{timeScale:1,duration:1,overwrite:true}); }),180);
+    });
+    return ()=>{ gsap.ticker.remove(raf); lenis.destroy(); };
+  });
+})();
+</script>
+</body>
+</html>
